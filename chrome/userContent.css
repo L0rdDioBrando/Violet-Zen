@@ -32,7 +32,7 @@
     }
 
     .search-wrapper .logo-and-wordmark .logo {
-      background: url("zen-logo-macchiato.svg") !important;
+      background: url("zen-logo-macchiato.svg"), url("https://raw.githubusercontent.com/IAmJafeth/zen-browser/main/themes/Macchiato/Lavender/zen-logo-macchiato.svg") no-repeat center !important;
       display: inline-block !important;
       height: 82px !important;
       width: 82px !important;
@@ -83,7 +83,7 @@
       color: #cad3f5 !important;
     }
 
-    .main-content .main-window {
+    .main-content {
       background-color: #181926 !important;
     }
 
