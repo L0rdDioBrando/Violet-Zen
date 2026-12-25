@@ -14,7 +14,6 @@
       --background-color-box: light-dark(#cad3f5, #24273a) !important;
       --card-background-color: #24273a !important;
     }
-
   }
 
   /* Variables and styles specific to about:newtab and about:home */
@@ -128,6 +127,9 @@
       --zen-colors-primary: #363a4f !important;
       --in-content-box-background: #363a4f !important;
       --zen-primary-color: #b7bdf8 !important;
+      --nav-notice-background-color: #24273a !important;
+      --input-search-icon-size: #24273a !important;
+      --page-nav-hr-background-color: #5b6078 !important;
     }
 
     groupbox,
@@ -139,6 +141,38 @@
     groupbox menulist {
       background: #363a4f !important;
       color: #cad3f5 !important;
+    }
+
+    .logo {
+      background-image: url("zen-logo.png") !important;
+    }
+
+    #search-container {
+      background: #181926 !important;
+    }
+
+    .nav-separator {
+      border-color: #5b6078 !important;
+    }
+
+    .text-box-trim-start,
+    .text-content,
+    .box-container,
+    .page-nav-heading,
+    #heading,
+    h2,
+    hr,
+    p {
+      color: #cad3f5;
+    }
+
+    .description {
+      color: #b8c0e0 !important
+    }
+
+    .icon,
+    .chevron-icon {
+      fill: #cad3f5 !important;
     }
 
     .main-content {
