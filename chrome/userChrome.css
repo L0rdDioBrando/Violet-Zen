@@ -168,6 +168,12 @@ menuitem:hover {
   color: var(--text) !important;
 }
 
+.urlbarView-row {
+  &[selected] {
+    --zen-selected-bg: var(--surface0) !important;
+  }
+}
+
 .urlbar-icon,
 .identity-box-button {
   fill: var(--subtext0) !important;
