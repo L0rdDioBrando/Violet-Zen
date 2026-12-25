@@ -11,6 +11,8 @@
       --color-accent-primary-active: rgb(194, 184, 248) !important;
       background-color: #24273a !important;
       --in-content-page-background: #24273a !important;
+      --background-color-box: light-dark(#cad3f5, #24273a) !important;
+      --card-background-color: #24273a !important;
     }
 
   }
@@ -20,31 +22,87 @@
 
     :root {
       --newtab-background-color: #24273a !important;
-      --newtab-background-color-secondary: #363a4f !important;
+      --newtab-background-color-secondary: #24273a !important;
       --newtab-element-hover-color: #363a4f !important;
       --newtab-text-primary-color: #cad3f5 !important;
       --newtab-wordmark-color: #cad3f5 !important;
       --newtab-primary-action-background: #b7bdf8 !important;
+      --border-color: #5b6078 !important;
+      --box-button-text-color-hover: #cad3f5 !important;
+      --button-background-color-primary: #24273a !important;
+      --button-background-color-primary-hover: #363a4f !important;
+      --button-text-color-primary-hover: #b7bdf8 !important;
     }
 
     .icon {
       color: #b7bdf8 !important;
     }
 
-    .search-wrapper .logo-and-wordmark .logo {
-      background: url("zen-logo-macchiato.svg"), url("https://raw.githubusercontent.com/IAmJafeth/zen-browser/main/themes/Macchiato/Lavender/zen-logo-macchiato.svg") no-repeat center !important;
+    .search-wrapper {
+      display: none !important;
+    }
+
+    .logo-and-wordmark .logo {
+      background-image: url("zen-logo.png") !important;
       display: inline-block !important;
-      height: 82px !important;
-      width: 82px !important;
-      background-size: 82px !important;
+      height: 164px !important;
+      width: 164px !important;
+      background-size: 164px !important;
+    }
+
+    .wordmark {
+      margin-top: 47px !important;
+      fill: #b7bdf8 !important;
     }
 
     @media (max-width: 609px) {
-      .search-wrapper .logo-and-wordmark .logo {
-        background-size: 64px !important;
-        height: 64px !important;
-        width: 64px !important;
+      .logo-and-wordmark .logo {
+        background-size: 128px !important;
+        height: 128px !important;
+        width: 128px !important;
       }
+    }
+
+    button#main-button:disabled {
+      background-color: #24273a;
+    }
+
+    .button-background.labelled {
+      color: #b7bdf8 !important;
+    }
+
+    .panel-trigger {
+      color: #cad3f5 !important;
+      background-color: #363a4f !important;
+    }
+
+    .customize-menu-content .manage-settings-footer {
+      background: none;
+    }
+
+    .nova-enabled .customize-menu-content {
+      background: #24273a;
+    }
+
+    .external-link,
+    .external-link:hover {
+      color: #b7bdf8 !important;
+      fill: #b7bdf8 !important;
+    }
+
+    .toggle-button[aria-pressed="true"] {
+      background-color: #b7bdf8 !important;
+      border: none !important;
+    }
+
+    .toggle-button {
+      background-color: #1e2030 !important;
+      fill: #b7bdf8 #1e2030;
+      border: none !important;
+    }
+
+    .nova-enabled .wallpaper-input {
+      border-color: #b7bdf8 !important;
     }
 
     .card-outer:is(:hover, :focus, .active):not(.placeholder) .card-title {
