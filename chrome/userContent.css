@@ -5,14 +5,41 @@
   /* Common variables affecting all pages */
   @-moz-document url-prefix("about:") {
     :root {
-      --in-content-page-color: #cad3f5 !important;
-      --color-accent-primary: #b7bdf8 !important;
+      --rosewater: #f4dbd6;
+      --flamingo: #f0c6c6;
+      --pink: #f5bde6;
+      --mauve: #c6a0f6;
+      --red: #ed8796;
+      --maroon: #ee99a0;
+      --peach: #f5a97f;
+      --yellow: #eed49f;
+      --green: #a6da95;
+      --teal: #8bd5ca;
+      --sky: #91d7e3;
+      --sapphire: #7dc4e4;
+      --blue: #8aadf4;
+      --lavender: #b7bdf8;
+      --text: #cad3f5;
+      --subtext1: #b8c0e0;
+      --subtext0: #a5adcb;
+      --overlay2: #939ab7;
+      --overlay1: #8087a2;
+      --overlay0: #6e738d;
+      --surface2: #5b6078;
+      --surface1: #494d64;
+      --surface0: #363a4f;
+      --base: #24273a;
+      --mantle: #1e2030;
+      --crust: #181926;
+      --accent: var(--lavender);
+      --in-content-page-color: var(--text) !important;
+      --color-accent-primary: var(--lavender) !important;
       --color-accent-primary-hover: rgb(208, 212, 250) !important;
       --color-accent-primary-active: rgb(194, 184, 248) !important;
-      background-color: #24273a !important;
-      --in-content-page-background: #24273a !important;
-      --background-color-box: light-dark(#cad3f5, #24273a) !important;
-      --card-background-color: #24273a !important;
+      background-color: var(--base) !important;
+      --in-content-page-background: var(--base) !important;
+      --background-color-box: light-dark(var(--text), var(--base)) !important;
+      --card-background-color: var(--base) !important;
     }
   }
 
@@ -20,21 +47,21 @@
   @-moz-document url("about:newtab"), url("about:home") {
 
     :root {
-      --newtab-background-color: #24273a !important;
-      --newtab-background-color-secondary: #24273a !important;
-      --newtab-element-hover-color: #363a4f !important;
-      --newtab-text-primary-color: #cad3f5 !important;
-      --newtab-wordmark-color: #cad3f5 !important;
-      --newtab-primary-action-background: #b7bdf8 !important;
-      --border-color: #5b6078 !important;
-      --box-button-text-color-hover: #cad3f5 !important;
-      --button-background-color-primary: #24273a !important;
-      --button-background-color-primary-hover: #363a4f !important;
-      --button-text-color-primary-hover: #b7bdf8 !important;
+      --newtab-background-color: var(--base) !important;
+      --newtab-background-color-secondary: var(--base) !important;
+      --newtab-element-hover-color: var(--surface0) !important;
+      --newtab-text-primary-color: var(--text) !important;
+      --newtab-wordmark-color: var(--text) !important;
+      --newtab-primary-action-background: var(--lavender) !important;
+      --border-color: var(--surface2) !important;
+      --box-button-text-color-hover: var(--text) !important;
+      --button-background-color-primary: var(--base) !important;
+      --button-background-color-primary-hover: var(--surface0) !important;
+      --button-text-color-primary-hover: var(--lavender) !important;
     }
 
     .icon {
-      color: #b7bdf8 !important;
+      color: var(--lavender) !important;
     }
 
     .search-wrapper {
@@ -51,7 +78,7 @@
 
     .wordmark {
       margin-top: 47px !important;
-      fill: #b7bdf8 !important;
+      fill: var(--lavender) !important;
     }
 
     @media (max-width: 609px) {
@@ -63,16 +90,16 @@
     }
 
     button#main-button:disabled {
-      background-color: #24273a;
+      background-color: var(--base);
     }
 
     .button-background.labelled {
-      color: #b7bdf8 !important;
+      color: var(--lavender) !important;
     }
 
     .panel-trigger {
-      color: #cad3f5 !important;
-      background-color: #363a4f !important;
+      color: var(--text) !important;
+      background-color: var(--surface0) !important;
     }
 
     .customize-menu-content .manage-settings-footer {
@@ -80,67 +107,67 @@
     }
 
     .nova-enabled .customize-menu-content {
-      background: #24273a;
+      background: var(--base);
     }
 
     .external-link,
     .external-link:hover {
-      color: #b7bdf8 !important;
-      fill: #b7bdf8 !important;
+      color: var(--lavender) !important;
+      fill: var(--lavender) !important;
     }
 
     .toggle-button[aria-pressed="true"] {
-      background-color: #b7bdf8 !important;
+      background-color: var(--lavender) !important;
       border: none !important;
     }
 
     .toggle-button {
-      background-color: #1e2030 !important;
-      fill: #b7bdf8 #1e2030;
+      background-color: var(--mantle) !important;
+      fill: var(--lavender) var(--mantle);
       border: none !important;
     }
 
     .nova-enabled .wallpaper-input {
-      border-color: #b7bdf8 !important;
+      border-color: var(--lavender) !important;
     }
 
     .card-outer:is(:hover, :focus, .active):not(.placeholder) .card-title {
-      color: #b7bdf8 !important;
+      color: var(--lavender) !important;
     }
 
     .top-site-outer .search-topsite {
-      background-color: #8aadf4 !important;
+      background-color: var(--blue) !important;
     }
 
     .compact-cards .card-outer .card-context .card-context-icon.icon-download {
-      fill: #a6da95 !important;
+      fill: var(--green) !important;
     }
   }
 
   /* Variables and styles specific to about:preferences */
   @-moz-document url-prefix("about:preferences") {
     :root {
-      --zen-colors-tertiary: #1e2030 !important;
-      --in-content-text-color: #cad3f5 !important;
-      --link-color: #b7bdf8 !important;
+      --zen-colors-tertiary: var(--mantle) !important;
+      --in-content-text-color: var(--text) !important;
+      --link-color: var(--lavender) !important;
       --link-color-hover: rgb(208, 212, 250) !important;
-      --zen-colors-primary: #363a4f !important;
-      --in-content-box-background: #363a4f !important;
-      --zen-primary-color: #b7bdf8 !important;
-      --nav-notice-background-color: #24273a !important;
-      --input-search-icon-size: #24273a !important;
-      --page-nav-hr-background-color: #5b6078 !important;
+      --zen-colors-primary: var(--surface0) !important;
+      --in-content-box-background: var(--surface0) !important;
+      --zen-primary-color: var(--lavender) !important;
+      --nav-notice-background-color: var(--base) !important;
+      --input-search-icon-size: var(--base) !important;
+      --page-nav-hr-background-color: var(--surface2) !important;
     }
 
     groupbox,
     moz-card {
-      background: #24273a !important;
+      background: var(--base) !important;
     }
 
     button,
     groupbox menulist {
-      background: #363a4f !important;
-      color: #cad3f5 !important;
+      background: var(--surface0) !important;
+      color: var(--text) !important;
     }
 
     .logo {
@@ -148,11 +175,11 @@
     }
 
     #search-container {
-      background: #181926 !important;
+      background: var(--crust) !important;
     }
 
     .nav-separator {
-      border-color: #5b6078 !important;
+      border-color: var(--surface2) !important;
     }
 
     .text-box-trim-start,
@@ -163,89 +190,89 @@
     h2,
     hr,
     p {
-      color: #cad3f5;
+      color: var(--text);
     }
 
     .description {
-      color: #b8c0e0 !important
+      color: var(--subtext1) !important
     }
 
     .icon,
     .chevron-icon {
-      fill: #cad3f5 !important;
+      fill: var(--text) !important;
     }
 
     .main-content {
-      background-color: #181926 !important;
+      background-color: var(--crust) !important;
     }
 
     .identity-color-blue {
-      --identity-tab-color: #8aadf4 !important;
-      --identity-icon-color: #8aadf4 !important;
+      --identity-tab-color: var(--blue) !important;
+      --identity-icon-color: var(--blue) !important;
     }
 
     .identity-color-turquoise {
-      --identity-tab-color: #8bd5ca !important;
-      --identity-icon-color: #8bd5ca !important;
+      --identity-tab-color: var(--teal) !important;
+      --identity-icon-color: var(--teal) !important;
     }
 
     .identity-color-green {
-      --identity-tab-color: #a6da95 !important;
-      --identity-icon-color: #a6da95 !important;
+      --identity-tab-color: var(--green) !important;
+      --identity-icon-color: var(--green) !important;
     }
 
     .identity-color-yellow {
-      --identity-tab-color: #eed49f !important;
-      --identity-icon-color: #eed49f !important;
+      --identity-tab-color: var(--yellow) !important;
+      --identity-icon-color: var(--yellow) !important;
     }
 
     .identity-color-orange {
-      --identity-tab-color: #f5a97f !important;
-      --identity-icon-color: #f5a97f !important;
+      --identity-tab-color: var(--peach) !important;
+      --identity-icon-color: var(--peach) !important;
     }
 
     .identity-color-red {
-      --identity-tab-color: #ed8796 !important;
-      --identity-icon-color: #ed8796 !important;
+      --identity-tab-color: var(--red) !important;
+      --identity-icon-color: var(--red) !important;
     }
 
     .identity-color-pink {
-      --identity-tab-color: #f5bde6 !important;
-      --identity-icon-color: #f5bde6 !important;
+      --identity-tab-color: var(--pink) !important;
+      --identity-icon-color: var(--pink) !important;
     }
 
     .identity-color-purple {
-      --identity-tab-color: #c6a0f6 !important;
-      --identity-icon-color: #c6a0f6 !important;
+      --identity-tab-color: var(--mauve) !important;
+      --identity-icon-color: var(--mauve) !important;
     }
   }
 
   /* Variables and styles specific to about:addons */
   @-moz-document url-prefix("about:addons") {
     :root {
-      --zen-dark-color-mix-base: #1e2030 !important;
-      --background-color-box: #24273a !important;
+      --zen-dark-color-mix-base: var(--mantle) !important;
+      --background-color-box: var(--base) !important;
     }
   }
 
   /* Variables and styles specific to about:protections */
   @-moz-document url-prefix("about:protections") {
     :root {
-      --zen-primary-color: #24273a !important;
-      --social-color: #c6a0f6 !important;
-      --coockie-color: #91d7e3 !important;
-      --fingerprinter-color: #eed49f !important;
-      --cryptominer-color: #b7bdf8 !important;
-      --tracker-color: #a6da95 !important;
+      --zen-primary-color: var(--base) !important;
+      --social-color: var(--mauve) !important;
+      --coockie-color: var(--sky) !important;
+      --fingerprinter-color: var(--yellow) !important;
+      --cryptominer-color: var(--lavender) !important;
+      --tracker-color: var(--green) !important;
       --in-content-primary-button-background-hover: rgb(84, 89, 116) !important;
-      --in-content-primary-button-text-color-hover: #cad3f5 !important;
-      --in-content-primary-button-background: #494d64 !important;
-      --in-content-primary-button-text-color: #cad3f5 !important;
+      --in-content-primary-button-text-color-hover: var(--text) !important;
+      --in-content-primary-button-background: var(--surface1) !important;
+      --in-content-primary-button-text-color: var(--text) !important;
     }
 
 
     .card {
-      background-color: #363a4f !important;
+      background-color: var(--surface0) !important;
     }
   }
 }
